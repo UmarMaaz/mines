@@ -1,0 +1,6 @@
+{
+  "name": "Pakistan Mining Atlas",
+  "description": "An interactive physical and economic resource visualizer plotting all major mines across Pakistan, detailing reserves, excavation depth, employee counts, and operation profiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
